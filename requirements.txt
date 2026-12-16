@@ -1,0 +1,6 @@
+openpyxl==3.1.5
+scipy==1.18.1
+
+# 아래 둘은 AI 평가 실행(run_ai_eval.py)에만 필요합니다. 버전은 지정하지 않았습니다.
+openai
+google-genai
